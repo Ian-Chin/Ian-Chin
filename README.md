@@ -23,7 +23,7 @@ Asia Pacific University of Technology &amp; Innovation (APU)
 
 ---
 
-## Article about me
+## Articles about me
 
 <table>
 <tr>
